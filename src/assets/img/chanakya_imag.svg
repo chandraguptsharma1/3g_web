@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg baseProfile="tiny" height="300px" version="1.2" width="300px" xmlns="http://www.w3.org/2000/svg">
+  <defs />
+  <g id="figure" transform="translate(50, 50)">
+    <circle cx="150" cy="50" fill="#e6b98c" r="50" />
+    <path d="M100 50 C 100 0, 200 0, 200 50 C 200 100, 100 100, 100 50" fill="#000000" />
+    <rect fill="#e87528" height="100" width="100" x="100" y="100" />
+    <path d="M100 200 L150 250 L200 200 Z" fill="#ffd43b" />
+    <rect fill="#e6b98c" height="50" width="20" x="75" y="125" />
+    <rect fill="#e6b98c" height="50" width="20" x="205" y="125" />
+  </g>
+</svg>

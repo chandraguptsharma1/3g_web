@@ -1,0 +1,28 @@
+.banner {
+  width: 100%;
+  overflow: hidden; /* Prevent overflow issues */
+}
+
+.banner{
+    padding: 150px 0 100px 0;
+}
+
+.slider-container {
+  width: 80%;
+}
+
+.slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px; /* Adjust padding as needed */
+}
+
+.header-img {
+  width: 100%;
+  height: auto;
+}
+
+.slick-dots {
+  bottom: 20px; /* Position dots as needed */
+}
