@@ -7,6 +7,7 @@ import { NavBar } from "./NavBar";
 import { Projects } from "./Projects";
 import ReserchAndPaper from "./ReserchAndPaper/ReserchAndPaper";
 import Testimonal from "./Testominal/Testimonal";
+import { MobileSection } from "./mobileSection";
 
 const HomePage = () => {
   const [page, setPage] = useState("");
@@ -15,6 +16,7 @@ const HomePage = () => {
   }, [page]);
   return (
     <div className="App">
+      {/* <MobileSection /> */}
       <NavBar />
       <Banner />
       <Contents />
