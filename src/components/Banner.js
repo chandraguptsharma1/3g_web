@@ -1,6 +1,6 @@
-import headerImg from "../assets/img/chanacky.png";
-import slider2 from "../assets/slider/Slider2.png";
-import slider3 from "../assets/slider/Slider3.png";
+import headerImg from "../assets/slider/sliderImage.png";
+import slider2 from "../assets/slider/sliderImage2.png";
+import slider3 from "../assets/slider/sliderImage3.png";
 import bannerBg from "../assets/img/banner-bg.png";
 
 import Slider from "react-slick";
@@ -75,7 +75,7 @@ export const Banner = () => {
                   <img
                     src={slide.image}
                     alt={slide.title}
-                    className="h-auto w-full max-w-[180px] object-contain md:max-w-[240px] lg:max-w-[300px]"
+                    className="h-auto w-full  object-contain "
                   />
                 </div>
               </div>
